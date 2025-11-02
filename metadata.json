@@ -1,0 +1,7 @@
+{
+  "uuid": "simple-icon@sergiy",
+  "name": "Simple Top Icon",
+  "description": "Places a simple icon in the top bar.",
+  "version": 1,
+  "shell-version": ["49"]
+}
